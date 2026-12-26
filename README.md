@@ -37,6 +37,6 @@ HUD ekran dışında kaldıysa **Ayarlar → Konumu sıfırla** seçeneğini kul
 
 Uygulama yerel oyun günlüklerini okur. Ayarlar, rota ve biyoloji kayıtları `%APPDATA%\ExoGezgin` içinde saklanır. Çevrimiçi satıcı araması, seçilen merkez sistemini ve aranan ürün veya gemi adını [Spansh](https://www.spansh.co.uk/) servisine gönderir.
 
-© 2026 ExoGezgin. Tüm hakları saklıdır. Kişisel ve ticari olmayan kullanım içindir. Kurulum ve kişisel yedekleme dışında yazılı izin olmadan kopyalama, yeniden dağıtım, satış ve kendi eseri gibi sunma yasaktır. Kanunun tanıdığı haklar saklıdır. Ayrıntılar uygulamadaki **F1 → Lisans** bölümündedir.
+© 2026 OdahviingTv. Tüm hakları saklıdır. Kişisel ve ticari olmayan kullanım içindir. Kurulum ve kişisel yedekleme dışında yazılı izin olmadan kopyalama, yeniden dağıtım, satış ve kendi eseri gibi sunma yasaktır. Kanunun tanıdığı haklar saklıdır. [Türkçe ve İngilizce kullanım lisansını okuyun](LICENSE).
 
 ExoGezgin bağımsız bir yardımcı uygulamadır. Elite Dangerous, Spansh ve üçüncü taraf bileşenlerin hakları ilgili sahiplerine aittir.
