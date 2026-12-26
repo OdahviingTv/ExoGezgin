@@ -1,10 +1,10 @@
-# ExoGezgin 1.4
+# ExoGezgin – Kullanım Rehberi / User Guide
 
 Elite Dangerous için Türkçe Windows yardımcısı. Oyun ekranında ekzobiyoloji rotasını, seçilen satıcıyı veya hedef geminin bildirilen ödülünü gösterir.
 
 ## Başlangıç
 
-1. **ExoGezgin-1.4.exe** dosyasını indir ve varsa eski sürümü kapat. Windows x64 için hazırlanmıştır. Python kurman gerekmez.
+1. [**ExoGezgin v1.4.0.1 – Windows x64**](https://github.com/OdahviingTv/ExoGezgin/raw/refs/heads/main/ExoGezgin-1.4.exe) dosyasını indir ve varsa eski sürümü kapat. Windows x64 için hazırlanmıştır. Python kurman gerekmez.
 2. Oyunu çerçevesiz veya pencereli modda çalıştır. Uygulamayı açıp **Ayarlar → HUD** seçeneğini etkinleştir.
 3. Üst şeritten bir mod seç. **Yalnızca oyun öndeyken** açıksa masaüstünde HUD görünmez.
 4. **Ctrl + Alt + M** ile taşıma moduna gir. Koyu zemini fareyle sürükle. Aynı tuşlara tekrar basınca konum kilitlenir, arka plan şeffaflaşır ve tıklamalar oyuna geçer.
