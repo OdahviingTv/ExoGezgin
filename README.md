@@ -4,10 +4,37 @@ Elite Dangerous için Türkçe Windows yardımcısı. Oyun ekranında ekzobiyolo
 
 ## Başlangıç
 
-1. [**ExoGezgin v1.4.0.1 – Windows x64**](https://github.com/OdahviingTv/ExoGezgin/raw/refs/heads/main/ExoGezgin-1.4.exe) dosyasını indir ve varsa eski sürümü kapat. Windows x64 için hazırlanmıştır. Python kurman gerekmez.
+1. [**ExoGezgin v1.6 – Windows x64**](https://github.com/OdahviingTv/ExoGezgin/raw/refs/heads/main/ExoGezgin-1.6.exe) dosyasını indir ve varsa eski sürümü kapat. Windows x64 için hazırlanmıştır. Python kurman gerekmez.
 2. Oyunu çerçevesiz veya pencereli modda çalıştır. Uygulamayı açıp **Ayarlar → HUD** seçeneğini etkinleştir.
 3. Üst şeritten bir mod seç. **Yalnızca oyun öndeyken** açıksa masaüstünde HUD görünmez.
 4. **Ctrl + Alt + M** ile taşıma moduna gir. Koyu zemini fareyle sürükle. Aynı tuşlara tekrar basınca konum kilitlenir, arka plan şeffaflaşır ve tıklamalar oyuna geçer.
+
+## v1.6 ile uygulama içinde Spansh rotası oluşturma
+
+1. **Rota → Spansh rotası** düğmesine bas. Başlangıç sistemini kontrol et. **Konumum** oyun günlüğündeki son sistemi getirir.
+2. Geminin atlama menzilini gir. Başlangıca dönen bir rota için **Dairesel rota** açık kalsın. Başka bir sisteme gitmek için bu seçeneği kapat ve bitiş sistemini yaz.
+3. Filtreleri ayarla ve **Rota oluştur** düğmesine bas. İnternet bağlantısı gerekir.
+4. Önizlemede sistemleri, gezegenleri, türleri ve toplam taban değerini incele. **Rotayı kullan** etkin rotayı değiştirir. Önizlemeyi kapatırsan mevcut rotan korunur.
+5. Üst şeritte **Ekzobiyoloji** modunu seç. Daha önce indirdiğin rotaları **Rota → CSV / JSON aç** ile kullanabilirsin.
+
+| Ayar | Varsayılan | Ne belirler? |
+| --- | ---: | --- |
+| Atlama menzili | 30 LY | Geminin tek atlamada gidebildiği mesafe |
+| Yarıçap | 25 LY | Hedeflerin aranacağı bölge |
+| En az tür değeri | 10.000.000 Cr | Hedef tür başına alt sınır. Alana 10000000 yaz. |
+| En uzak gezegen | 50.000 LS | Sisteme varış noktasından gezegene en fazla mesafe |
+| Sistem sınırı | 100 | Bir sistemde birden fazla hedef gezegen olabilir. |
+| Thargoid bölgelerinden kaçın | Açık | Spansh’a iletilen rota tercihi |
+
+**Liste yalnızca biyolojik hedefleri gösterir.** Ara atlamaları ve dönüşü oyun içindeki galaksi haritasında planla. Sonuç yoksa yarıçapı büyütmeyi veya minimum tür değerini düşürmeyi dene.
+
+### Sonraki sistemi otomatik kopyalama
+
+Bir sistemdeki son açık rota gezegenini tamamladığında ExoGezgin sıradaki açık sistemin adını panoya yazar. **Galaxy Map** arama kutusuna tıkla ve **Ctrl + V** ile yapıştır. Hedefi seçip rotayı oyun içinde çiz.
+
+- Aynı sistemde açık gezegen varsa veya rota bittiyse pano değişmez.
+- Otomatik kopyalama başlangıçta açıktır ve önceki pano içeriğinin yerini alır. Kapatmak için **Ayarlar → Sonraki sistemi kopyala** seçeneğini kullan.
+- Yeniden kopyalamak için Ekzobiyoloji modunda **Ctrl + Alt + C** tuşlarına bas.
 
 ## HUD modları
 
@@ -35,7 +62,7 @@ HUD ekran dışında kaldıysa **Ayarlar → Konumu sıfırla** seçeneğini kul
 
 ## Veriler ve kullanım koşulları
 
-Uygulama yerel oyun günlüklerini okur. Ayarlar, rota ve biyoloji kayıtları `%APPDATA%\ExoGezgin` içinde saklanır. Çevrimiçi satıcı araması, seçilen merkez sistemini ve aranan ürün veya gemi adını [Spansh](https://www.spansh.co.uk/) servisine gönderir.
+Rota oluştururken başlangıç ve bitiş sistemleri ile seçilen filtreler Spansh’a gönderilir. Uygulama yerel oyun günlüklerini okur. Ayarlar, rota ve biyoloji kayıtları `%APPDATA%\ExoGezgin` içinde saklanır. Çevrimiçi satıcı araması, seçilen merkez sistemini ve aranan ürün veya gemi adını [Spansh](https://www.spansh.co.uk/) servisine gönderir.
 
 © 2026 OdahviingTv. Tüm hakları saklıdır. Kişisel ve ticari olmayan kullanım içindir. Kurulum ve kişisel yedekleme dışında yazılı izin olmadan kopyalama, yeniden dağıtım, satış ve kendi eseri gibi sunma yasaktır. Kanunun tanıdığı haklar saklıdır. [Türkçe ve İngilizce kullanım lisansını okuyun](LICENSE).
 
